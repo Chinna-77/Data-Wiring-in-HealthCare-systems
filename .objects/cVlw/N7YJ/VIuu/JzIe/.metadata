@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Weight",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "JzIeKrKI1kmMr_JLl7ubqQ",
+  "Reference": "ucazSPy-QEmGzAoTAOlSoQ/JzIeKrKI1kmMr_JLl7ubqQ",
+  "ParentRef": "ucazSPy-QEmGzAoTAOlSoQ/VIuuKiwKvk2x__lLAjr4Rw",
+  "Created": "2025-08-17T06:55:01.312716Z",
+  "Updated": "2025-08-17T06:55:01.312716Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

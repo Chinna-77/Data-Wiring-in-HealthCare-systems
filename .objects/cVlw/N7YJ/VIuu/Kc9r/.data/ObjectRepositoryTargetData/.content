@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Eg29W6odqUy7mFI7JLO-qw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="calculatestuff.com/health/bmi-calculator" CVScreenId="fc3311e0-67cb-4324-aba0-efee2afa9b10" CvElementArea="602, 753, 109, 46" CvTextArea="617, 767, 76, 16" CvTextArgument="Calculate" CvType="Button" DesignTimeRectangle="604, 755, 104, 42" ElementType="Button" FullSelectorArgument="&lt;webctrl id='calculate-button' tag='INPUT' /&gt;" Guid="37d16cb5-8688-455b-9ca3-5b45604a6f9d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BMI Calculator' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5a0283589a82f10875302bec09df1f42.png" xmlns="">0v4zvyXT4A0qewwUJWrnllQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

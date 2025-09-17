@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Calculate",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Kc9rHMn2wkS-XjsOufMr6w",
+  "Reference": "ucazSPy-QEmGzAoTAOlSoQ/Kc9rHMn2wkS-XjsOufMr6w",
+  "ParentRef": "ucazSPy-QEmGzAoTAOlSoQ/VIuuKiwKvk2x__lLAjr4Rw",
+  "Created": "2025-08-17T06:59:04.4850643Z",
+  "Updated": "2025-08-17T06:59:04.4850643Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

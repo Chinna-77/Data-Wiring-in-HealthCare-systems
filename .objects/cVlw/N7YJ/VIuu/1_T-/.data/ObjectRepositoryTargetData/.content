@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4Lfb0SFxm0i_ku6lTS9PKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="calculatestuff.com/health/bmi-calculator" DesignTimeRectangle="303, 440, 432, 611" ElementType="Container" FullSelectorArgument="&lt;webctrl id='calculator-form' tag='FORM' /&gt;" Guid="b1cc081c-9f77-4647-af5a-f9203f80709a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BMI Calculator' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1353f18dc2f1193fa9eec8bb58e810b1.png" xmlns="">04C0UasVYgEq3sar18Z3A-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

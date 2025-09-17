@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome BMI Calculator - Google Chrome",
+  "Type": "App",
+  "Id": "cVlwGXFNRUCY7I_AvaejZQ",
+  "Reference": "ucazSPy-QEmGzAoTAOlSoQ/cVlwGXFNRUCY7I_AvaejZQ",
+  "Created": "2025-08-17T06:27:03.9568291Z",
+  "Updated": "2025-08-17T06:27:03.9568291Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

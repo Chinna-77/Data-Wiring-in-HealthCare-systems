@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Program Manager(1)",
+  "Type": "Screen",
+  "Id": "En_YvdwcIke3sLxEy310ng",
+  "Reference": "ucazSPy-QEmGzAoTAOlSoQ/En_YvdwcIke3sLxEy310ng",
+  "ParentRef": "ucazSPy-QEmGzAoTAOlSoQ/XRneqOzDSUmuAnICvbXqrA",
+  "Created": "2025-08-17T06:23:45.3735489Z",
+  "Updated": "2025-08-17T06:23:45.3735489Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

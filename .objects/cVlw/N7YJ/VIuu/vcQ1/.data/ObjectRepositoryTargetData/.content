@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u2urncJJsUyasTR_yDKGPQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="calculatestuff.com/health/bmi-calculator" CVScreenId="f3d57f63-f2d7-43dd-8b4c-7fde50d56d84" CvElementArea="327, 579, 132, 45" CvType="InputBox" DesignTimeRectangle="329, 580, 130, 43" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='feet' tag='INPUT' type='number' class='form-control' aaname='Height' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b9a75c23-625c-42f4-ac98-0ab1b08a3fec" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BMI Calculator' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f3d57f63-f2d7-43dd-8b4c-7fde50d56d84" CvTextArea="327, 557, 57, 21" CvTextArgument="Height" CvType="Text" DesignTimeRectangle="310, 547, 417, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='height-weight-inputs' tag='LABEL' type='' class='col-xs-12 control-label align-left' aaname='Height' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Height' /&gt;" Guid="9afb9e09-2076-4b15-beb5-be36dbb9e1a8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d6970b02abc1c34c26f33f863147d8ca.png" xmlns="">05GvBFQANOESmXuBZE3tiQQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

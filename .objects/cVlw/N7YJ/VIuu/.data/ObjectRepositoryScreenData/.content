@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="x5JGoeHf-km4jYkLo5X_qg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1098" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFGSURBVDhPrdNLK0VRGIDhI7eipCj/iCL/gPwDUkTIbUImDAwMlBJCKbkP3O9KGFBMzEnkfou8r3Y62z7lDHz1dL69zl6Xb+21YkQKOvCOFzz/wXfe0ITvyMIKxlGIoiRMYxYZiGVjFTU+JBmtmMf/DbCGWh+SjDYsILSCHTSgDvVoDH4T5QeYw88AbuIFNvCAS6zjFtdBfoW7uDy0iZbQjEwsogdpmMAgUtGPKaSjC5ES7FiNc2yhCic4RCX2cQrbNxEp4QZH8LCY2/ERLtuaLecJtptHSmhHDhysF7ZPYhgetgE4ay66ESnB+ipwhiWUw9l2UYZtjMJoQegcOOs97Pwa5NZrOS7b3PYRGAkPUicK4GfqQz4882PIw1CQG6EBrG8Z/lmKY8ygBHtw8GJYlpvpO6HLFH+dXeYnPuJy/c6D6xyLfQGjIYClvat6OwAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='BMI Calculator' /&gt;" Url="https://www.calculatestuff.com/health/bmi-calculator" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="4bdaf4537538ef37c7f674a4a7aa868d.jpg" xmlns="">0uvZsckL-90SnFexSEqljYg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

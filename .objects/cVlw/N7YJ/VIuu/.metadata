@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome BMI Calculator",
+  "Type": "Screen",
+  "Id": "VIuuKiwKvk2x__lLAjr4Rw",
+  "Reference": "ucazSPy-QEmGzAoTAOlSoQ/VIuuKiwKvk2x__lLAjr4Rw",
+  "ParentRef": "ucazSPy-QEmGzAoTAOlSoQ/N7YJvCRQnU-mVaIpTlrp_w",
+  "Created": "2025-08-17T06:32:32.7376089Z",
+  "Updated": "2025-08-17T06:32:32.7376089Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
